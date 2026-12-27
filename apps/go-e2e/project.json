@@ -1,0 +1,9 @@
+{
+  "name": "go-e2e",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/go-e2e/src",
+  "tags": ["category:app", "e2e"],
+  "implicitDependencies": ["go"],
+  "targets": {}
+}

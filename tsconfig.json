@@ -7,6 +7,12 @@
   "references": [
     {
       "path": "./packages/vx/react"
+    },
+    {
+      "path": "./apps/go-e2e"
+    },
+    {
+      "path": "./apps/go"
     }
   ],
   "compilerOptions": {

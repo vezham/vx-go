@@ -5,6 +5,10 @@
 
 .vezham
 
+# Go metadata generation owns these fallback pages.
+/apps/go/public/404.html
+/apps/go/public/offline.html
+
 # MDX content
 # **/content/**/*.mdx
 

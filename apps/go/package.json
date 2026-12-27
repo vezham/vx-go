@@ -1,0 +1,6 @@
+{
+  "name": "go",
+  "version": "27.0.1",
+  "private": true,
+  "type": "module"
+}
